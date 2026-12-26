@@ -1,0 +1,45 @@
+{
+  "schema": "ptp.public-data/1",
+  "asOf": "2026-12-26",
+  "cityRowsUpdatedAt": {
+    "lists": "2026-12-25T14:08:01.000Z",
+    "certifications": "2026-12-25T14:10:27.000Z",
+    "postings": "2026-12-22T20:00:31.000Z",
+    "exams": "2026-12-26",
+    "titles": "2026-12-02T19:23:30.000Z"
+  },
+  "examsSource": "DCAS exam pages and schedules on nyc.gov",
+  "certificationsSince": "2026-08-28",
+  "files": {
+    "list_facts.json": {
+      "sha256": "6b76325be02665797f9fba5e9476fbe1e009ef63e4ead2b1b2555240513a84b9",
+      "bytes": 1146214,
+      "rows": 891
+    },
+    "exams.json": {
+      "sha256": "9e77f3420acb2800963ad3ca33db5ddd003614c833ba4cc97f9a76c4077a3d9e",
+      "bytes": 453882,
+      "rows": 2650
+    },
+    "postings.json": {
+      "sha256": "4d155b6e120f9dfded6f06ff0bafd5611737d9d74290e1f2d5eda790dbd02bd6",
+      "bytes": 1252564,
+      "rows": 1484
+    },
+    "notices.json": {
+      "sha256": "586fd8ba927d980f5c66909eaa80c1751cbc16629b876fcec106f01e0501de5a",
+      "bytes": 29466,
+      "rows": 26
+    },
+    "titles.json": {
+      "sha256": "4488715b272358e2c08e9f30602b4d8c36e96cbf609db4034e55fd0181737440",
+      "bytes": 547639,
+      "rows": 2643
+    }
+  },
+  "note": "Public NYC civil-service data. Same file for every user; matching happens on the phone.",
+  "signature": {
+    "alg": "Ed25519",
+    "value": "fepIxlOxPiCRewRGuei2owFhTwLCgKNa1TSBszLeuKvdAes5gi6KH7EU1qS5QndL4vOdIdH5Ek+YO0/u8gVQAg=="
+  }
+}
